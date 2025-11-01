@@ -1,0 +1,9 @@
+EmployeeID,Name,Department,Salary,JoinDate,City
+E001,John Doe,Sales,60000,2018-05-10,New York
+E002,Jane Smith,Marketing,,2019-03-15,Los Angeles
+E003,Peter Jones,Sales,65000,2018-05-10,new york
+E004,Mary Brown,HR,55000,2020-01-20,Chicago
+E005,Chris Lee,Marketing,70000,2019-03-15,Los Angeles
+E006,Lisa Green,,52000,2021-07-30,Chicago
+E007,John Doe,Sales,60000,2018-05-10,New York
+E008,Kevin White,IT,80000,,Houston
